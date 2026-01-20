@@ -7,7 +7,7 @@ public class HelloWorld{
         System.out.println("x + y = " + (x * y));
 
         // changes added in the maple branch
-        System.out.println("This code added in maple");
+        System.out.println("something completely different");
         System.out.println("This being added in maple #2");
     }
 }
