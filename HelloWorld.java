@@ -4,7 +4,7 @@ public class HelloWorld{
 
         System.out.println("This is a second line");
         int x = 2, y = 2;
-        System.out.println("x + y = " + (x + y));
+        System.out.println("x + y = " + (x * y));
 
         // changes added in the maple branch
         System.out.println("This code added in maple");
