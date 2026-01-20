@@ -8,6 +8,7 @@ public class HelloWorld{
 
         // changes added in the maple branch
         System.out.println("This was rewritten in main");
+        System.out.println("something completely different");
         System.out.println("This being added in maple #2");
 
         System.out.println("this is a third add in maple");
