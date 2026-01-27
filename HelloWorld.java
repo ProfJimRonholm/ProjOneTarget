@@ -12,5 +12,7 @@ public class HelloWorld{
         System.out.println("This being added in maple #2");
 
         System.out.println("this is a third add in maple");
+
+        System.out.println("adding code to demo commit from GUI");
     }
 }
